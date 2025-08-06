@@ -1,0 +1,6 @@
+[flavor]
+dark = "flexoki-dark"
+
+[mgr]
+hovered = { fg = "#000000", bg = "#BEED7E" }
+border_style = { fg = "#F7F7F7" }
