@@ -12,3 +12,6 @@ vim.keymap.set("i", "<C-k>", "<Up>", { desc = "Move up in insert mode" })
 -- Saltos de pagina centrados
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Salta media pagina abajo con la vista centrada" })
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Salta media pagina arriba con la vista centrada" })
+
+-- Oil
+vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })

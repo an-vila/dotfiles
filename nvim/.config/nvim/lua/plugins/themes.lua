@@ -91,7 +91,7 @@ return {
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "rose-pine", -- Cambia aquí el tema por defecto si quieres
+      colorscheme = "tokyonight", -- Cambia aquí el tema por defecto si quieres
     },
   },
 }
