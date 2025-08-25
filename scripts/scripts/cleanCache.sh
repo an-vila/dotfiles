@@ -1,6 +1,6 @@
 #!/bin/bash
 
-BATCH_SIZE=5
+BATCH_SIZE=3
 CACHE_DIR="$HOME/.cache"
 
 # Colores TokyoNight
