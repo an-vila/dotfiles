@@ -20,7 +20,7 @@ return {
         styles = {
           bold = true,
           italic = true,
-          transparency = true, -- Habilita transparencia
+          transparency = false, -- Habilita transparencia
         },
 
         groups = {
@@ -56,13 +56,15 @@ return {
   {
     "rebelot/kanagawa.nvim",
     priority = 1000,
-    opts = {},
+    opts = {
+      transparent = false,
+    },
   },
   -- Tema Tokyonight
   {
     "folke/tokyonight.nvim",
     opts = {
-      transparent = true,
+      transparent = false,
       styles = {
         sidebars = "transparent",
         floats = "transparent",
@@ -79,19 +81,34 @@ return {
         -- Configuraciones importantes para evitar problemas
         theme = "bathory", -- o el que prefieras
         variant = "dark",
-        transparent = true,
+        transparent = false,
         term_colors = true,
       })
     end,
   },
+  -- Tema Cyberdream
   {
-    { "catppuccin/nvim", name = "catppuccin", priority = 1000 },
+    "scottmckendry/cyberdream.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = {
+      transparent = false,
+    },
+  },
+  -- Tema Solarized Osaka
+  {
+    "craftzdog/solarized-osaka.nvim",
+    lazy = false,
+    priority = 1000,
+    opts = {
+      transparent = false,
+    },
   },
   -- Configuración de LazyVim para escoger el tema por defecto
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokyonight", -- Cambia aquí el tema por defecto si quieres
+      colorscheme = "tokyonight-night", -- Cambia aquí el tema por defecto si quieres
     },
   },
 }

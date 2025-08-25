@@ -6,3 +6,15 @@ linemode = "size_and_mtime"
 show_hidden = true
 show_symlink = true
 
+[opener]
+edit = [
+    { run = 'nvim "$@"', desc = "Edit with Neovim", block = true },
+]
+
+text = [
+    { run = 'nvim "$@"', desc = "Edit with Neovim", block = true },
+]
+
+code = [
+    { run = 'nvim "$@"', desc = "Edit with Neovim", block = true },
+]

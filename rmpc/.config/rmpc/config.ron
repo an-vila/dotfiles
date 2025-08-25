@@ -6,7 +6,7 @@
     password: None,
     theme: "temaAnder",
     cache_dir: None,
-    on_song_change: ["~/.config/rmpc/notify.sh"],
+    on_song_change: ["~/.config/rmpc/scripts/notify.sh"],
     volume_step: 5,
     lyrics_dir: "/home/andervilarino/Lyrics",
     max_fps: 30,
@@ -148,12 +148,12 @@
                         direction: Vertical,
                         panes: [
                           (
-                            size: "75%",
+                            size: "65%",
                             borders: "ALL",
                             pane: Pane(AlbumArt),
                           ),
                           (
-                            size: "25%",
+                            size: "35%",
                             borders: "NONE",
                             pane: Split(
                               direction: Vertical,

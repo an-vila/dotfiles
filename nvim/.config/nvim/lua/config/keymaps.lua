@@ -13,5 +13,8 @@ vim.keymap.set("i", "<C-k>", "<Up>", { desc = "Move up in insert mode" })
 vim.keymap.set("n", "<C-d>", "<C-d>zz", { desc = "Salta media pagina abajo con la vista centrada" })
 vim.keymap.set("n", "<C-u>", "<C-u>zz", { desc = "Salta media pagina arriba con la vista centrada" })
 
--- Oil
-vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
+-- Navegacion paneles
+vim.keymap.set("n", "<C-k>", ":wincmd k<CR>")
+vim.keymap.set("n", "<C-j>", ":wincmd j<CR>")
+vim.keymap.set("n", "<C-h>", ":wincmd h<CR>")
+vim.keymap.set("n", "<C-l>", ":wincmd l<CR>")
