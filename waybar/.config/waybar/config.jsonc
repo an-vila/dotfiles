@@ -18,15 +18,13 @@
     "hyprland/workspaces"
   ],
   "modules-right": [
-    "custom/mail",
     "custom/updates",
     "spacer",
     "pulseaudio",
     "pulseaudio#microphone",
     "upower",
     "clock",
-    "tray",
-    "custom/notification"
+    "tray"
   ],
   "tray": {
     "icon-size": 16,
@@ -196,13 +194,6 @@
   },
   "upower": {
     "icon-size": 16
-  },
-  "custom/notification": {
-    "format": "{}",
-    "exec": "~/.config/waybar/scripts/notifications.sh",
-    "on-click": "sleep 0.1; swaync-client -t -sw",
-    "on-click-right": "swaync-client -C",
-    "interval": 5,
-    "tooltip": false
   }
 }
+

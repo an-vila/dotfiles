@@ -26,7 +26,7 @@ autoload -U compinit && compinit
 
 
 if command -v zoxide &>/dev/null; then
-  eval "$(zoxide init --cmd cd zsh)"
+    eval "$(zoxide init --cmd cd zsh)"
 fi
 
 zinit cdreplay -q
@@ -57,7 +57,6 @@ zstyle ":fzf-tab:complete:cd:*" fzf-preview "ls --color $realpath"
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls -la --color=always $realpath'
 
 # Alias
-alias neovim="NVIM_APPNAME='neovim' nvim"
 alias ls="ls --color"
 alias c="clear"
 alias q="exit"
