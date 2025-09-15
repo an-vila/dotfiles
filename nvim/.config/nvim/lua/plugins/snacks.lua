@@ -185,7 +185,7 @@ return {
 
 			-- Snacks Picker
 			{"<leader><space>", function() require("snacks").picker.files() end, desc = "Find Files (Snacks Picker)",},
-			{"<leader>fc", function() require("snacks").picker.files({ cwd = "~/.config/neovim/lua" }) end, desc = "Find Config File",},
+			{"<leader>fc", function() require("snacks").picker.files({ cwd = "~/.config/nvim/lua" }) end, desc = "Find Config File",},
 			{"<leader>fg", function() require("snacks").picker.grep() end, desc = "Grep word",},
 			{"<leader>fwg", function() require("snacks").picker.grep_word() end, desc = "Search Visual selection or Word", mode = { "n", "x" },},
 			{"<leader>fk", function() require("snacks").picker.keymaps({ layout = "ivy" }) end, desc = "Search Keymaps (Snacks Picker)",},

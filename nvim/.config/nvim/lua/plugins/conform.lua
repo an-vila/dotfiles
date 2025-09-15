@@ -29,8 +29,8 @@ return {
 				typescript = { "biome-check" },
 				javascriptreact = { "biome-check" },
 				typescriptreact = { "biome-check" },
-				css = { "biome-check" },
-				html = { "biome-check" },
+				css = { "prettier" },
+				html = { "prettier" },
 				svelte = { "prettier" },
 				json = { "prettier" },
 				yaml = { "prettier" },
@@ -55,8 +55,7 @@ return {
 				"$FILENAME",
 				"--tab-width",
 				"4",
-				"--use-tabs",
-				"false",
+				"--bracket-same-line",
 			},
 		}
 		conform.formatters.shfmt = {
