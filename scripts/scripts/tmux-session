@@ -1,0 +1,20 @@
+#!/bin/bash
+
+SESSION=$1
+CURRENT_DIR=$(pwd)
+
+SESSION_EXISTS=$(tmux list-sessions | grep $SESSION)
+
+if [ "$SESSION_EXISTS" = "" ]; then
+  tmux new-session -d -s $SESSION -c "$CURRENT_DIR"
+
+  tmux rename-window -t 1 "Neovim"
+  tmux send-keys -t "Neovim" "nvim" C-m
+
+  tmux new-window -t $SESSION:2 -n "Terminal" -c "$CURRENT_DIR"
+
+  tmux new-window -t $SESSION:3 -n "Live_Server" -c "$CURRENT_DIR"
+  tmux send-keys -t "Live_Server" "live-server --browser=brave-browser" C-m
+fi
+
+tmux attach-session -t $SESSION:1
