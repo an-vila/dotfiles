@@ -3,7 +3,11 @@ return {
 		"folke/tokyonight.nvim",
 		lazy = false,
 		priority = 1000,
-		opts = {},
+		config = function()
+			require("tokyonight").setup({
+				-- transparent = true,
+			})
+		end,
 	},
 	{
 		"rose-pine/neovim",
@@ -12,6 +16,7 @@ return {
 			require("rose-pine").setup({
 				styles = {
 					italic = false,
+					-- transparency = true,
 				},
 			})
 			vim.cmd("colorscheme rose-pine")
@@ -21,26 +26,19 @@ return {
 		"rebelot/kanagawa.nvim",
 	},
 	{
-		"nyoom-engineering/oxocarbon.nvim",
-		-- Add in any other configuration;
-		--   event = foo,
-		--   config = bar
-		--   end,
-	},
-	{
-		"mcauley-penney/techbase.nvim",
-		config = function(_, opts)
-			vim.cmd.colorscheme("techbase")
-		end,
-		priority = 1000,
-	},
-	{
 		"darianmorat/gruvdark.nvim",
 		lazy = false,
 		priority = 1000,
 		opts = {},
 	},
 	{
-		"romgrk/doom-one.vim"
+		"metalelf0/black-metal-theme-neovim",
+		lazy = false,
+		priority = 1000,
+		config = function()
+			require("black-metal").setup({
+				variant = "dark",
+			})
+		end,
 	},
 }

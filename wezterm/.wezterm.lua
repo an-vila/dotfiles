@@ -15,7 +15,7 @@ config.animation_fps = 1
 -- or, changing the font size and color scheme.
 config.font = wezterm.font("Input Mono")
 config.font_size = 16
-config.color_scheme = "tokyonight_night"
+config.color_scheme = "rose-pine"
 config.enable_tab_bar = false
 config.window_background_opacity = 1
 

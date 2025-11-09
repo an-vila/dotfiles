@@ -1,7 +1,7 @@
 # vim:fileencoding=utf-8:foldmethod=marker
 
 # BEGIN_KITTY_THEME
-# vague kitty
+# Tokyo Night
 include current-theme.conf
 # END_KITTY_THEME
 
@@ -11,7 +11,7 @@ include current-theme.conf
 #: individual font faces and even specify special fonts for particular
 #: characters.
 
-  font_family      JetBrains Mono
+  font_family      Input Mono 
   bold_font        auto
   italic_font      auto
   bold_italic_font auto
@@ -25,7 +25,7 @@ include current-theme.conf
 #: <https://sw.kovidgoyal.net/kitty/kittens/choose-fonts/#font-spec-
 #: syntax>.
 
-  font_size 14.0
+  font_size 15.0
 
 #: Font size (in pts).
 
@@ -1272,7 +1272,7 @@ window_margin_width 10
 
 #: The foreground and background colors.
 
-#: background_opacity 0.90
+# background_opacity 0.7
 
 #: The opacity of the background. A number between zero and one, where
 #: one is opaque and zero is fully transparent. This will only work if
@@ -1303,7 +1303,7 @@ window_margin_width 10
 #: will only work if dynamic_background_opacity was enabled in the
 #: original config.
 
-#: background_blur 64
+# background_blur 40
 
 #: Set to a positive value to enable background blur (blurring of the
 #: visuals behind a transparent window) on platforms that support it.
@@ -1359,7 +1359,7 @@ window_margin_width 10
 #: decrease_background_opacity) or the remote control facility.
 #: Changing this option by reloading the config is not supported.
 
-background_tint 0.95
+# background_tint 0.95
 
 #: How much to tint the background image by the background color. This
 #: option makes it easier to read the text. Tinting is done using the
