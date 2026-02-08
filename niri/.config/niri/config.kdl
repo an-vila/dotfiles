@@ -1,0 +1,11 @@
+include "niriConfigs/input.kdl"
+include "niriConfigs/outputs.kdl"
+include "./noctalia.kdl"
+include "niriConfigs/layout.kdl"
+include "niriConfigs/miscelanea.kdl"
+include "niriConfigs/window-rules.kdl"
+include "niriConfigs/binds.kdl"
+
+
+spawn-at-startup "qs" "-c" "noctalia-shell"
+

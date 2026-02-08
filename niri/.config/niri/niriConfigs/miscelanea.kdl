@@ -1,0 +1,19 @@
+hotkey-overlay {
+    skip-at-startup
+}
+
+spawn-at-startup "hypridle"
+
+prefer-no-csd
+
+screenshot-path "~/Imágenes/Capturas de pantalla/Captura de pantalla %Y-%m-%d %H-%M-%S.png"
+
+animations {
+	workspace-switch {
+		off
+	}
+}
+
+environment {
+  QT_QPA_PLATFORMTHEME "qt6ct"
+}
