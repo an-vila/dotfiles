@@ -5,7 +5,11 @@ return {
 		priority = 1000,
 		config = function()
 			require("tokyonight").setup({
-				-- transparent = true,
+				transparent = true,
+				styles = {
+					comments = { italic = false },
+					keywords = { italic = false },
+				},
 			})
 		end,
 	},
@@ -16,7 +20,7 @@ return {
 			require("rose-pine").setup({
 				styles = {
 					italic = false,
-					-- transparency = true,
+					transparency = true,
 				},
 			})
 			vim.cmd("colorscheme rose-pine")
@@ -24,6 +28,11 @@ return {
 	},
 	{
 		"rebelot/kanagawa.nvim",
+		config = function()
+			require("kanagawa").setup({
+				transparent = false,
+			})
+		end,
 	},
 	{
 		"darianmorat/gruvdark.nvim",
@@ -32,12 +41,35 @@ return {
 		opts = {},
 	},
 	{
-		"metalelf0/black-metal-theme-neovim",
+		"craftzdog/solarized-osaka.nvim",
 		lazy = false,
 		priority = 1000,
 		config = function()
-			require("black-metal").setup({
-				variant = "dark",
+			require("solarized-osaka").setup({
+				transparent = false,
+			})
+		end,
+	},
+	{
+		"rktjmp/lush.nvim",
+		lazy = false,
+	},
+	{ "metalelf0/jellybeans-nvim", name = "jellybeans-nvim", lazy = false, priority = 1000 },
+	{
+		"xiantang/darcula-dark.nvim",
+		dependencies = {
+			"nvim-treesitter/nvim-treesitter",
+		},
+	},
+	{
+		"EdenEast/nightfox.nvim",
+		lazy = false,
+		priority = 1000,
+		config = function()
+			require("nightfox").setup({
+				options = {
+					transparent = true,
+				},
 			})
 		end,
 	},

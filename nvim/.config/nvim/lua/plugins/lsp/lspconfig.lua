@@ -118,6 +118,7 @@ return {
 			capabilities = capabilities,
 			filetypes = {
 				"html",
+				"typescriptreact",
 				"css",
 				"sass",
 				"scss",
@@ -193,6 +194,23 @@ return {
 			},
 		})
 
+		lspconfig.basedpyright.setup({
+			capabilities = capabilities,
+		})
+
+		lspconfig.angularls.setup({
+			capabilities = capabilities,
+			filetypes = { "typescript", "html", "typescriptreact", "typescript.tsx" },
+		})
+
+		lspconfig.tailwindcss.setup({
+			capabilities = capabilities,
+			filetypes = { "html", "typescriptreact", "typescript", "javascript", "javascriptreact" },
+		})
+
+		lspconfig.gopls.setup({
+			capabilities = capabilities,
+		})
 		-- ( comment the ones in mason )
 		-- local lspconfig = require("lspconfig")
 		-- local capabilities = require("blink.cmp").get_lsp_capabilities() -- Import capabilities from blink.cmp

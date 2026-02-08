@@ -66,6 +66,7 @@ alias web="tmux-session"
 eval "$(fzf --zsh)"
 
 export PATH="$HOME/scripts:$PATH"
+export PATH=$PATH:/usr/local/go/bin
 
 # User specific environment
 if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
@@ -73,3 +74,6 @@ if ! [[ "$PATH" =~ "$HOME/.local/bin:$HOME/bin:" ]]; then
 fi
 export PATH
 export EDITOR="nvim"
+if [ "$XDG_SESSION_TYPE" = "wayland" ]; then
+    export MOZ_ENABLE_WAYLAND=1
+fi
