@@ -1,0 +1,7 @@
+base = "luajit"
+
+[vim]
+any = true
+
+[MiniFiles]
+any = true
