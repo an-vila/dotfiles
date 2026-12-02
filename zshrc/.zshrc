@@ -1,7 +1,6 @@
 export PATH="/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin:$PATH"
 
 export PATH="$HOME/scripts:$PATH"
-export PATH="$PATH:/usr/local/go/bin"
 export PATH="$HOME/.config/emacs/bin:$PATH"
 
 # User specific environment
@@ -86,3 +85,6 @@ zinit cdreplay -q
 
 # Load Angular CLI autocompletion.
 source <(ng completion script)
+
+export PATH="$PATH:/usr/local/go/bin:$HOME/go/bin"
+
