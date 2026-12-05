@@ -1,1 +1,1 @@
-vim.cmd("colorscheme godot")
+vim.cmd("colorscheme sonokai")
